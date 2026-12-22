@@ -5,6 +5,7 @@
 **Transformo ideas en aplicaciones que funcionan: de la base de datos a la pantalla.**
 
 [![GitHub](https://img.shields.io/badge/@JuanQuiros24-0f2027?style=flat-square&logo=github&logoColor=white)](https://github.com/JuanQuiros24)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Quiros-0A66C2?style=flat-square)](https://www.linkedin.com/in/juan-manuel-quiros-atehortúa-56099b406/)
 ![Repos](https://img.shields.io/badge/proyectos-6-2c5364?style=flat-square)
 ![Estado](https://img.shields.io/badge/estado-aprendiendo%20y%20construyendo-3fb950?style=flat-square)
 
